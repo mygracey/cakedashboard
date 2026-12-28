@@ -401,13 +401,14 @@
     }
 
     .dashboard .main-area {
-        background: darksalmon;
+        background: whitesmoke;
     }
 
     .dashboard .main-area .analysis-card-wrapper {
         grid-template-columns: 1fr;
         padding-right: 5%;
         padding-left: 5%;
+        background: whitesmoke;
     }
 
     .dashboard .main-area .analysis-card-wrapper .card {
