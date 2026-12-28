@@ -381,6 +381,7 @@
         display: grid;
         grid-template-columns: 250px 250px;
         gap: 2rem;
+        background: whitesmoke;
     }
 
     .dashboard .main-area .chart-wrapper {
